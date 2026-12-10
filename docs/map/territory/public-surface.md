@@ -4,7 +4,7 @@
 
 What consumers can name: the export barrel, `JustTooltip`'s parameters and dartdoc, the enums,
 `JustTooltipTheme`, `JustTooltipController` and the `TooltipRegistry` type — and the policy
-boundary they draw (`CLAUDE.md`: consumers own anchor choice, theme values, `show()` timing,
+boundary they draw (`AGENTS.md`: consumers own anchor choice, theme values, `show()` timing,
 content, hover enabling).
 
 ## Governing decisions
